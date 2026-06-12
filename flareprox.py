@@ -256,7 +256,7 @@ function createProxyRequest(request, targetURL) {
   const proxyHeaders = new Headers()
   const allowedHeaders = [
     'accept', 'accept-language', 'accept-encoding', 'authorization',
-    'cache-control', 'content-type', 'origin', 'referer', 'user-agent'
+    'cache-control', 'content-type', 'cookie', 'origin', 'referer', 'user-agent'
   ]
 
   // Copy allowed headers
